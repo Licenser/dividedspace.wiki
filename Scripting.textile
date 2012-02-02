@@ -1,0 +1,31 @@
+h1. Script
+
+Welche Ziele
+* masse angeben 
+> z.B.: 40-200 für Jäger
+> z.B.: 150000 - * für alle Schiffe >= dem light Battleship
+
+Ziel anvisiert
+* ID/Objekt von dem Ship
+
+Ziel verfolgen
+* Ja oder NEIN
+> wird das Ziel verfolgen wenn es die maximale Distanz überschreitet
+
+minimale Distanz
+* Das Schiff sollte nicht näher als diesen Wert sein sonst Rückzug/ausweichen/umfliegen
+> sollte man für mehre Schiffstypen angeben können
+
+maximale Distanz
+* Das Schiff sollte versuchen diese Distanz zu erreichen bzw niemals darüber zu kommen
+> sollte man für mehre Schiffstypen angeben können
+
+Anvisiert oder unter beschuss von einem anderen Schiff außer meinem Ziel
+* ignorieren
+* angreifen (Ziel ändern)
+* Rückzug
+
+kein vorgegebenes Ziel mehr vorhanden
+* greife Das Ziel an was am nahsten ist
+* Rückzug(zum träger)
+* rumschweben
