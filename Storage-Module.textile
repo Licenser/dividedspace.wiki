@@ -1,0 +1,18 @@
+h1. Storage Module
+
+Mithilfe dieses Modul kann man Rohstoffe lagern.
+
+h2. Spezielle Eigenschaften
+
+Kapazität 
+Anzahl der Lagerplätze
+
+h2. Aufwertung
+
+Jede Aufwertung des Lagermoduls bringt mehr Lagerplätze und mehr Kapazität pro Lagerplatz.
+
+h2. Kenngrößen
+
+Bezeichnung: Module, Energieverbrauch, Kapazität
+* I: 1, ???, 200 
+* II: 2, ???, 450 
