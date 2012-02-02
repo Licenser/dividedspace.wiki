@@ -1,0 +1,15 @@
+h1. EPIC - Epic Processor for Intergalactic Combat
+
+*Vorschlag*
+
+Die reihenvolge bei schiffsaktionen wird wie bei D&D / Shadowrun anhand einer Initiativprobe bestimmt. Wie diese Probe genau assieht weiß ich noch nicht, ich würde sie auf der Beweglichkeit, Sensorklasse und schiffsgröße / crew des Schiffes basieren lassen.
+
+Beweglichkeit da, wer schneller ist kann schneller reagieren.
+
+Sensorklasse da, wer den Feind zuerst sieht hat den vorteil sich vorbereiten zu können.
+
+Schiffsgröße bzw. crew, da je mehr leute auf einem Schiff sind desto mehr zeit ist nötig diese zu koordinieren.
+
+Zufall bzw. da, es sonst zu berechenbar wird.
+
+Die reienvolge der abarbeitung wird einmal zu beginn des Kampfes festgelegt, danach bis zum ende beibehalten da es keien wirklichen sinn macht die berechnung jedesmal neu zu generieren und es somit vermieden wird das schiffe durch zufall kurz hintereinander zweimal agieren können.
