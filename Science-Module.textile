@@ -1,0 +1,12 @@
+h1. Wissenschaftsmodul
+
+Mithilfe dieses Moduls kann geforscht werden. Es produziert Forschungspunkte.
+
+h2. Spezielle Eigenschaften
+
+Forschungspunkte
+Ressourcenverbrauch
+
+h2. Aufwertung
+
+Jede Aufwertung erhöht die produktion von Forschungspunkten.
