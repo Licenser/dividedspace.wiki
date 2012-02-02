@@ -1,0 +1,12 @@
+h1. Harvesting Module
+
+Mithilfe dieses Moduls können Rohstoffe abgebaut werden.
+
+h2. Spezielle Eigenschaften
+
+Abbaumenge (Wieviel ein Modul pro Tickabbauen kann)
+welche Ressource (Welche Ressourcen dieses Modul abbaut)
+
+h2. Aufwertung
+
+Jede Aufwertung erhöht die Abbaumenge bei gleicher Zeit.
