@@ -1,0 +1,12 @@
+h1. Armor Module
+
+Mithilfe von diesem Modul hat das entsprechende Schiff oder die Station eine Rüstung. Dadurch hält das Schiff oder die Station auch ohne einen Schild länger durch.
+
+h2. Spezielle Eigenschaften
+
+Schadensreduktion (Wieviel Schaden eine Panzerung standhalten kann bis sie (bzw. das Schiff) Schaden nimmt [bei Schadenreduktion 40 und einer Laserschaden mit Stärke 30 würde kein Schaden verursacht])
+Haltbarkeitspunkte (Wieviel Schaden ein Panzerung einsteckt bevor sie vollkommen zerstört ist)
+
+h2. Aufwertung
+
+Jede Aufwertung verbessert bzw. erhöht die Rüstung.
