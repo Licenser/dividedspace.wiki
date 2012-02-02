@@ -1,0 +1,14 @@
+h1. Eskortschiffe
+
+Diese Schiffe sind zur Unterstützung der Großschiffe und des Mutterschiffs gedacht. Sie besitzen nich besonders viel Platz. Sind auch zum Rohstoffabbau geeignet.
+
+h2. Besonderheit
+
+- wenig platz für Module
+- wendiger als größere Schiffe
+- schneller als größere Schiffe
+
+Schiffsgrößen:
+|Frigatte I:| 9 Module|
+|Frigatte II:| 15 Module|
+|Frigatte III:| 23 Module|
