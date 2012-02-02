@@ -1,0 +1,26 @@
+h1. Energiequellenmodul
+
+Mithilfe diese Moduls kann Energie produziert oder gespeichert werden. Kann also auch als Akku dienen.
+
+h2. Spezielle Eigenschaften
+
+max Entladung (Energie die er pro Tick abgeben kann)
+Energie Output (Energie die er pro Tick erzeugt)
+Kapazität(Energiespeicher, Akku)
+Effizienz (Wieviel Ressourcen man brauch um eine Energie Einheit zu Produzieren)
+Ressourcenverbrauch
+
+h2. Aufwertung
+
+Jede Aufwertung erhöht den Energie Output, die Kapazität und die Effiziens (mehr Energie bei weniger Rohstoffverbrauch).
+
+h2. Kenngrößen
+
+Bezeichnung, Module, Akku, Output, Effizienz*
+
+* I: 1, 50, -, -
+* IIA: 3, 100, 10, 1:1
+* IIB: 3, 100, 4, 1:2
+
+*Effizienz sagt aus, wie viel Rohstoff ich brauche, um wieviel Energie zu erzeugen
+(3:2 bedeutet also aus 3 Rohstoffen werden 2 Einheiten Energie)
