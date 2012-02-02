@@ -1,0 +1,25 @@
+h1. Resources
+
+Mithilfe von Ressourcen können:
+     - Module gebaut werden
+     - Module betrieben werden
+     - Energie produziert werden
+     - Stationen oder Schiffe gebaut werden
+
+Vorerst wird es 4 resources geben, 3 Baustoffe und 1nen Treibstoff/Energiestoff
+
+h2. 1 Ressource zum produzieren von Energie([[Phlogiston]])
+
+Mithilfe dieser Ressource wird z.B. Energie produziert.
+
+h2. 2 Ressource Baustoff ([[ein Erz]])
+
+Hauptrohstoff überhaupt. Wird für fast alles benötigt.
+
+h2. 3 Ressource spezieller Baustoff ([[Kohlenstoff]])
+
+Mithilfe dieser Ressource wird z.B. geforscht.
+
+h2. 4 Ressource spezieller Baustoff ([[Kristall]])
+
+Mithilfe dieser Ressource werden z.B. bessere Module gebaut.¯
