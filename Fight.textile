@@ -1,4 +1,4 @@
-h1. Kampf
+h1. Fight
 
 Es wird das [[EPIC]] system (Epic Processor for Intergalactic Combat) genutzt.
 
