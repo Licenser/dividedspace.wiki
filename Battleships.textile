@@ -1,0 +1,16 @@
+h1. Battleships
+
+Sind mächtige Schiffe die oft mit sehr guten Waffenmodulen ausgerüstet sind. Werden meist für Kämpfe benutzt.
+
+h2. Besonderheit
+
+- viel Platz für viele Module
+- größte baubare Schiff
+
+Schiffsgrößen:
+ |Zerstörer I:| 42 Module|
+ |Zerstörer II:| 90 Module|
+ |Zerstörer III:| 168 Module|
+
+ |Kreuzer:| 253 Module|
+ |Schlachtschiff:| 423 Module|
