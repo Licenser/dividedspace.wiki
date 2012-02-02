@@ -1,0 +1,13 @@
+h1. Sensorenmodul
+
+Mithilfe dieses Moduls kann man einen bestimmten Bereich sehen und es dient zum Zielen für die Waffen.
+
+h2. Spezielle Eigenschaften
+
+Sicht-Reichweite
+Empfindlichkeit (ob man große oder kleine Schiffe Scanen kann)
+Zielgenauigkeit (wie genau man trifft)
+
+h2. Aufwertung
+
+Jede Aufwertung verbessert die Sicht-Reichweite, die Empfindlichkeit und die Zielgenauigkeit des Moduls.
