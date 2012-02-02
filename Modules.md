@@ -59,7 +59,7 @@ h2. [[Sensor Module]]
 
 Sensoren entdecken weit entfernte Schiffe oder verbessern die Zielgenauigkeit
 
-h2. [[Building and Repair Module]]
+h2. [[Build and Repair Module]]
 
 Baumodule können neue Einheiten/Module bauen und Beschädiges wieder reparieren
 
