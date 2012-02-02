@@ -1,0 +1,125 @@
+h1. EVIL - Evil Visualisation of Intertergalactic Lasery
+
+Die Engine zur Darstellung von Kämpfen im Browser.
+
+{{toc}}
+
+h2. Technik
+
+HTML 5 Canvas (kein IE), Demo "hier":http://code.licenser.net/projects/spacebg/repository/show/interface.
+
+h2. Format
+
+Array von Arrays von Aktionen.
+
+Aktionen:
+
+* @spawn@
+* @move@
+* @attack@
+* @destroyed@
+
+<pre>
+[
+  [
+    {
+      "type": "spawn",
+      "data": {
+        "id": "[id]",
+        "team": "one|two"
+        "type": {
+          "name": "Fighter L|Fighter H|Frigate L|Mothership",
+          "hull": [amount of hit point]
+        },
+      }
+    } |
+    {
+      "type": "move",
+      "unit": "[id]"
+      "position": {
+        "x": [coordinate],
+        "y": [coordinate]
+      }
+    } |
+    {
+      "type": "attack",
+      "unit": "[id]",
+      "target": "[id]",
+      "damage": [amount of damage (hit points)]
+      "partials": [
+        {
+          "type": "impact|shield_impact",
+          "damage": [amount of damage (hit point)]
+        },
+        ...
+      ]
+    } |
+    {
+      "type": "destroyed",
+      "unit": "[id]"
+    },
+    ...
+  ],
+  ...
+]
+</pre>
+
+h3. Neue Funktionen (Debugging, Ticket #201)
+
+h4. highlight
+
+Hervorhebung eines Feldes durch ein farbiges Sechseck (innerhalb des Feld-Hexagons); ist an die Einheit gebunden, bis sie zerstört wird. Abschalten mit der Farbe @off@.
+
+<pre>
+{
+  "type": "highlight",
+  "unit": "[id]"
+  "color": "red|orange|yellow|green|cyan|blue|magenta" | null
+}
+</pre>
+
+h4. target
+
+Anvisieren (Linie zwischen Angreifer und Ziel); sichtbar für 1 Tick.
+
+<pre>
+{
+  "type": "target",
+  "unit": "[id]",
+  "target": "[id]"
+}
+</pre>
+
+h4. pause
+
+Pausieren; Breakpoint.
+
+<pre>
+{
+  "type": "pause"
+}
+</pre>
+
+h4. log
+
+Schreibt eine Nachricht in die Konsole.
+
+<pre>
+{
+  "type": "log",
+  "message": "..."
+}
+</pre>
+
+h4. info
+
+Speichert eine Nachricht zu einer Einheit, die bei @mouseover@ angezeigt wird.
+
+<pre>
+{
+  "type": "info",
+  "unit": "[id]",
+  "mode": "set|append",
+  "message": "[HTML]"
+}
+</pre>
