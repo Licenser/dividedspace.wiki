@@ -1,0 +1,85 @@
+h1. Weapon Module
+
+
+h2. Spezielle Eigenschaften
+
+
+h3. Reichweite
+
+* Die Reichweite im Kampf. 
+
+h3. Stärke
+
+* Der Schaden den Waffen bei feindlichen Schiffen machen
+
+h3. Genauigkeit
+
+* Wie Zielgenau diese Waffe ist, wichtig für den Kampf mit und gegen Jägern
+
+h3. Energieverbrauch
+
+* Wieviel Energie diese Waffe verbraucht
+
+h4. Materialverbrauch
+
+* Welche anderen Recourcen in welcher Menge beim Abfeuern der Waffe verbraucht werden
+
+* Nur bei Projektilwaffen (Torpedos, Raketen etc) erforderlich
+
+h3. Feuerrate
+
+* Wie oft eine Waffe in einem Kampftick schießen kann
+
+h2. Ideen
+
+Es gibt mehrere Klassen von Waffen jeweils spezialisiert auf verschiedene Einsatzgebiete.
+
+
+Was für waffen für mittlere Schiffe?
+
+h3. Torpedos
+
+* Wenig platzverbrauch
+* Wenig energieverbrauch
+* Geringe reichweite
+* Trifft sehr schlecht bei schnellen / manövrierbaren Schiffen
+* Trifft gut gegen große schiffe
+* macht viel schaden
+* langsame feuerrate
+
+h3. Punktverteidigung
+
+* Mittlerer Platzverbrauch
+* Hoher Energieverbrauch (durch hohe Feuerrate)
+* Geringe Reichweite
+* Geringer Schaden
+* Relative Genauigkeit (kann Bomber (sind evtl. Jäger gemeint?) treffen, aber nur gelegentlich)
+* Schnelle Feuerrate (gleicht Trefferchance aus)
+
+h3. Jägerwaffen
+
+* Hohe Treffsicherheit
+* Sehr geringe Reichweite
+* Braucht hohe Manövrierbarkeit
+* Geringer Energieverbrauch
+
+h3. Schwere waffen
+
+* Hoher Energieverbrauch
+* Sehr hoher Schaden
+* Nahezu wirkungslos gegen manövrierbare Schiffe
+* Braucht große Schiffe als Ziel
+* Hoher Platzverbrauch
+* Hohe (große) Reichweite
+
+h3. Mittlere waffen
+
+* durchscnittlich in allem
+
+
+h3. Langstreckenraketen?
+
+* Hoher schaden
+* nur auf lange strecken
+* nur auf sehr große ziele
+* ungenau
