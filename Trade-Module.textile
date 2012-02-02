@@ -1,0 +1,11 @@
+h1. Trade Module
+
+Mithilfe dieses Moduls kann gehandelt werden.
+
+h2. Spezielle Eigenschaften
+
+Maximal verwaltbare Lagerplätze
+
+h2. Aufwertung
+
+Bei jeder Aufwertung des Moduls können mehr Lagerplätze zum Verkaufen angeboten werden, falls man diese Anzahl an Lagerplätzen besitzt.
