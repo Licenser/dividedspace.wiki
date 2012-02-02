@@ -1,0 +1,17 @@
+h1. Trade
+
+Gehandelt wird mithilfe des Handelsmoduls. 
+
+Siehe [[Handelsmodul]]
+
+h2. Prinzip
+
+Der Spieler der Handeln möchte fliegt in die nähe eines anderen Schiffes oder einer anderen Station seiner Fraktion das ein Handelsmodul besitzt und kann dort Rohstoffe kaufen oder seine Rohstoffe lagern.
+
+h2. Kaufen
+
+Wenn man einen Rohstoff kaufen/eintauschen möchte muss man den Rohstoff mitbringen den der Spieler haben will von dem man den Rohstoff haben möchte und tauscht dann praktisch den Inhalt des Lagerplatzes aus. Das muss nicht 1:1 passieren.
+
+h2. Verkaufen
+
+Wenn man einen Rohstoff verkaufen/eintauschen möchte bietet man dieses Rohstoff entweder von seinem eigenem Schiff über das Handelsmodul aus an oder man mietet sich einen Lagerplatz oder mehrere bei einer Station oder ein Schiff aus seiner Fraktion, das ein Handelsmodul besitzt an.¯
