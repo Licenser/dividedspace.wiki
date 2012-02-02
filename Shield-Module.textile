@@ -1,0 +1,17 @@
+h1. Shield Module
+
+h2. Spezielle Eigenschaften
+
+
+h3. Schildpunkte
+
+* Wieviel das Schild einstecken kann bis es versagt
+
+h3. Regenerationspunkte
+
+* Wie schnell es sich nach einem Kampf wieder aufläd, wieviele Schildpunkte es innerhalb eines Globenticks wieder aufläd
+
+
+h3. Druchlässigkeit
+
+* Wieviel Schaden ein Schild nciht ablenken bzw. absorbieren kann
