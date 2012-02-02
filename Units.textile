@@ -1,0 +1,53 @@
+h1. Einheiten
+
+Es gitb insgesammt 5 Klassen von Einheiten.
+
+Eine Einheit hat volgende Charakteristiken:
+
+* Größe/Hüllen-Form(später)
+* Ressourcenkosten
+* Leermasse
+* Wendigkeit/Masseabhängig
+* Hüllenstärke
+* Minimalcrew/Standardbesatzung
+
+Kurze Übersicht der Größen der Einheiten:
+
+|Jäger I|3 Module|
+|Jäger II|5 M|
+|Frigatte I|9 M|
+|Frigatte II|15 M|
+|Frigatte III|23M|
+|Zerstörer I|42 M|
+|Zerstörer II|90 M|
+|Zerstörer III|168 M|
+|Kreuzer|253 M|
+|Schlachtschiff|423 M|
+|Mutterschiff|650 M|
+
+|Basis I|150 M|
+|Basis II|250 M|
+|Basis III|500 M|
+|Basis IV|755 M|
+|Basis V|1200 M|
+
+h2. [[Stationen]]
+
+Eine Station ist ein stationäres Objekt im All mit beachtlicher Größe.
+
+h2. [[Mutterschiffe]]
+
+Das Mutterschiff ist das Startschiff, und kann, wenn richtig eingesetzt, das mächtigste einzelne Schiff einer Flotte sein.
+Kein Spieler kann mehr als 1 Mutterschiff bauen.
+
+h2. [[Großschiffe]]
+
+Großschiffe sind träge aber mächtige Einheiten, ihre Zahl ist stark begrenzt.
+
+h2. [[Begleitschiffe]]
+
+Begleitschiffe sind kleinere und wendigere Schiffe, zahlen dies jedoch mit geringerer Stabilität und weniger Platz.
+
+h2. [[Jäger]]
+
+Jäger sind das Rückrad einer Flotte. Sie treten in Schwadronen auf und können durch Auswahl von Waffen auf verschiedene Aufgaben spezialisiert werden.
