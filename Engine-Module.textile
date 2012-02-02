@@ -1,0 +1,18 @@
+h1. Antriebsmodul
+
+Mithilfe dieses Moduls können Raumschiffe sich bewegen. Ist nicht für stationen verfügbar da, Stationen sich nicht bewegen können.
+
+h2. Spezielle Eigenschaften
+
+Antriebskraft
+
+h2. Aufwertung
+
+Jede Aufwertung bringt mehr Antriebskraft und kostet mehr Energie.
+
+h2. Kenngrößen
+
+Bezeichnung: Module, Schub, Energieverbrauch Kampf / Raumflug
+* IA: 1, ???, 1 / 10 
+* IB: 1 ,???, 2 / 5
+* II: 2, ???, 4 / 8
