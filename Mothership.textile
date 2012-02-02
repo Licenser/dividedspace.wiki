@@ -1,0 +1,9 @@
+h1. Mothership
+
+Das Mutterschiff ist die Basis eines jeden Spielers und kann nicht zerstört werden. Wenn das Mutterschiff in einer Schlacht verliert, wird es zu einem zufälligen Sprungtor (der eigenen Fraktion) befördert.
+
+h2. Besonderheit
+
+- viel platz für viele Module
+- Basis des Spielers
+- 650 Module groß
