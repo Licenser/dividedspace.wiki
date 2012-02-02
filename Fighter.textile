@@ -1,0 +1,15 @@
+h1. Jäger
+
+Dies sind die wendigsten und schnellsten Einheiten die es gibt. Jäger können nur im hangar einer Station oder eines Schiffes gebaut werden.
+
+h2. Besonderheiten
+
+- kleinstes Schiff
+- kaum platz für Module
+- sehr wendig
+- sehr schnell
+
+
+Schiffsgrößen:
+* Jäger Klasse I: 3 Module
+* Jäger Klasse II: 5 Module
