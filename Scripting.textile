@@ -1,5 +1,20 @@
 h1. Script
 
+h2. Example
+```javascript
+var foes = unit.closest_foes();
+if (foes.length > 0) {
+  var foe = foes[0];
+  var weapons = unit.weapons();
+  for (var i = 0; i < weapons.length; i++) {
+    var weapon = weapons[i];
+    var range = weapon.range();
+    unit.intercept(foe, range);
+    weapon.fire(foe);
+  }
+}
+```
+
 Welche Ziele
 * masse angeben 
 > z.B.: 40-200 für Jäger
