@@ -1,2 +1,4 @@
 Welcome to the dividedspace wiki!
-[[Modules]]
+
+* [[Modules]]
+* [[Script]]
