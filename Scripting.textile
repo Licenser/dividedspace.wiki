@@ -15,6 +15,38 @@ if (foes.length > 0) {
 }
 ```
 
+h2. objects
+
+h3. unit
+
+Attributes
+* x()
+* y()
+* mass()
+* id()
+* fleet()
+* mass()
+
+Functions
+* closest_foes() -> retuns a list of all foes, closest first.
+* weapons() -> returns a list of all weapons.
+* move(x,y) -> moves the unit towards _x_ / _y_.
+* intercept(target, dist) -> heads towards a point in _dist_ of _target_.
+
+h3. weapon
+
+Attributes
+* integrety()
+* accuracy()
+* variation()
+* range()
+* rotatability()
+* damage()
+
+Functions
+* fire(target)
+
+h3. Thoughts
 Welche Ziele
 * masse angeben 
 > z.B.: 40-200 für Jäger
