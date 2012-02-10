@@ -20,12 +20,11 @@ h2. objects
 h3. unit
 
 Attributes
-* x()
-* y()
-* mass()
-* id()
-* fleet()
-* mass()
+* x() -> x coordinate of the unit.
+* y() -> y coordinate of the unit.
+* mass() -> mass of the unit.
+* id() -> id of the unit.
+* fleet() -> fleet name of the unit.
 
 Functions
 * closest_foes() -> retuns a list of all foes, closest first.
@@ -36,15 +35,15 @@ Functions
 h3. weapon
 
 Attributes
-* integrety()
-* accuracy()
-* variation()
-* range()
-* rotatability()
-* damage()
+* integrety() -> integrety of the weapon.
+* accuracy() -> accuracy of the weapon
+* variation() -> variation of the weapon.
+* range() -> optimal range of the weapon.
+* rotatability() -> rotability of the weapon.
+* damage() -> maximal damage of the weapon.
 
 Functions
-* fire(target)
+* fire(target) -> fires the weapon on the target.
 
 h3. Thoughts
 Welche Ziele
