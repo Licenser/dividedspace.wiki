@@ -33,7 +33,7 @@ Attributes
 * fleet() -> fleet name of the unit.
 
 Functions
-* closest_foes() -> retuns a list of all foes, closest first.
+* closest_foes([min_range, max_range, [min_mass, max_mass]]) -> retuns a list of all foes, closest first optinonally filtered by range or mass.
 * weapons() -> returns a list of all weapons.
 * move(x,y) -> moves the unit towards _x_ / _y_.
 * intercept(target, dist) -> heads towards a point in _dist_ of _target_.
