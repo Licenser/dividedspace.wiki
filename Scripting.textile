@@ -2,14 +2,20 @@ h1. Script
 
 h2. Example
 ```javascript
+// Find all foes sorted by distance
 var foes = unit.closest_foes();
+// If we found something
 if (foes.length > 0) {
+  // get the foe
   var foe = foes[0];
+  // itterate through the weapons
   var weapons = unit.weapons();
   for (var i = 0; i < weapons.length; i++) {
     var weapon = weapons[i];
+    // get the ship into weapons range
     var range = weapon.range();
     unit.intercept(foe, range);
+    //and fire
     weapon.fire(foe);
   }
 }
