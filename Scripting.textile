@@ -36,6 +36,7 @@ Functions
 * weapons() -> returns a list of all weapons.
 * move(x,y) -> moves the unit towards _x_ / _y_.
 * intercept(target, dist) -> heads towards a point in _dist_ of _target_.
+* dist(target) -> distance to the _target_.
 
 h3. weapon
 
