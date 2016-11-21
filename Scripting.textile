@@ -1,24 +1,23 @@
 h1. Script
 
 h2. Example
-```javascript
-// Find all foes sorted by distance
-var foes = unit.closest_foes();
-// If we found something
-if (foes.length > 0) {
-  // get the foe
-  var foe = foes[0];
-  // itterate through the weapons
-  var weapons = unit.weapons();
-  for (var i = 0; i < weapons.length; i++) {
-    var weapon = weapons[i];
-    // get the ship into weapons range
-    var range = weapon.range();
-    unit.intercept(foe, range);
-    //and fire
-    weapon.fire(foe);
-  }
-}
+```lua
+# find the closest target
+targets = unit.closest_foes()
+if #targets > 0 then
+  # get the first one
+  target = targets[1]
+  # for all weapons
+  for _, w in ipairs(unit.weapons()) do
+    r = w.range()
+    # if we are not in optimal range try to get to it
+    if r ~= unit.dist(target) then
+      unit.intercept(target, r)
+    end
+    #fire at the target
+    w.fire(target)
+  end
+end
 ```
 
 h2. objects
