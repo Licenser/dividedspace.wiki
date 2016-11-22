@@ -2,20 +2,33 @@ h1. Script
 
 h2. Example
 ```lua
--- find the closest target
-targets = unit.closest_foes()
-if #targets > 0 then
-  -- get the first one
-  target = targets[1]
-  -- for all weapons
-  for _, w in ipairs(unit.weapons()) do
-    r = w.range()
-    -- if we are not in optimal range try to get to it
-    if r ~= unit.dist(target) then
-      unit.intercept(target, r)
+-- iterate through weapons
+for _, w in ipairs(unit.weapons()) do
+  -- fire the weapon as often as it can
+  for i=1,w.fire_rate() do
+    -- if we don't have a target yet or our
+    -- current target is destroyed we find the
+    -- next best target
+    if (not target) or target.destroyed() then
+      targets = unit.closest_foes()
+      if #targets > 0 then
+        target = targets[1]
+       end
     end
-    -- fire at the target
-    w.fire(target)
+    if target and not target.destroyed() then
+      -- if we found a target that isn't destroyed
+      -- get the weapon range 
+      r = w.range()
+      -- try to intercept the target to the optimal range if
+      -- the target is new and the optimal distance isn't yet
+      -- reached.
+      if target ~= last_target and r ~= unit.dist(target) then
+        last_target = target
+        unit.intercept(target, r)
+      end
+      -- finally we fire the weapon
+      w.fire(target)
+    end
   end
 end
 ```
